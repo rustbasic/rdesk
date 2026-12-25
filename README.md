@@ -1,5 +1,7 @@
 # R-DESK
 
+> **Project update:** R-DESK is now **ezChat**, which runs both as a native desktop app and in the browser via WebAssembly (WASM). [Try ezChat in your browser](https://rustbasic.github.io/).
+
 This program was built for `Windows` using `Rust` and the `egui` library.
 
 The source code is not publicly available for security reasons.
